@@ -72,3 +72,42 @@
     transition: none;
   }
 }
+
+/* Links that jump to a section stop below the floating header */
+html {
+  scroll-padding-top: 96px;
+}
+
+/* Glass: header, hero panel and mobile menu only */
+.glass {
+  background: var(--color-background-primary-default);
+  border: 1px solid var(--afridly-glass-border);
+}
+
+@supports (backdrop-filter: blur(14px)) {
+  .glass {
+    background: var(--afridly-glass);
+    backdrop-filter: blur(14px);
+  }
+}
+
+/* Header: container width at the top, 960 px after a little scroll */
+.site-header {
+  max-width: 1136px;
+  transition:
+    max-width 300ms var(--ease-brand),
+    background-color 300ms var(--ease-brand),
+    box-shadow 300ms var(--ease-brand);
+}
+
+.site-header[data-scrolled="true"] {
+  max-width: 960px;
+  background: rgb(255 255 255 / 0.94);
+  box-shadow: 0 8px 24px rgb(11 15 14 / 0.10);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header {
+    transition: none;
+  }
+}

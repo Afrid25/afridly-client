@@ -1,4 +1,6 @@
 import { Inter } from "next/font/google";
+import { Header } from "@/components/layout/Header";
+import { SkipLink } from "@/components/layout/SkipLink";
 import { site } from "@/content/site";
 import "@/styles/globals.css";
 import "@/styles/afridly.css";
@@ -21,6 +23,8 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={inter.variable}>
       <body className="font-sans">
+        <SkipLink />
+        <Header />
         <main id="content" tabIndex={-1} className="outline-none">
           {children}
         </main>
