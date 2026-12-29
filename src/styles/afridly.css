@@ -111,3 +111,28 @@ html {
     transition: none;
   }
 }
+
+/* Main hero button: one light sweep after the page opens, then never again */
+.hero-cta {
+  position: relative;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-cta::after {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    left: 0;
+    width: 50%;
+    background: linear-gradient(100deg, transparent, rgb(255 255 255 / 0.75), transparent);
+    transform: translateX(-110%);
+    animation: hero-sweep 1200ms var(--ease-brand) 700ms 1 forwards;
+    pointer-events: none;
+  }
+}
+
+@keyframes hero-sweep {
+  to {
+    transform: translateX(220%);
+  }
+}

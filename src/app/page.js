@@ -1,6 +1,5 @@
-import { PageIntro } from "@/components/layout/PageIntro";
-import { site } from "@/content/site";
+import { Hero } from "@/components/sections/Hero";
 
 export default function Home() {
-  return <PageIntro title={site.name} text={site.description} />;
+  return <Hero />;
 }
