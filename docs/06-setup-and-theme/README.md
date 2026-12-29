@@ -18,7 +18,7 @@ npm install zod
 2. BoardUI files are `.tsx`. Leave them. If the command fails or insists on TypeScript, copy the same files from the public repository `github.com/BoardUI/boardui` (MIT) into the same places under `src/`, and keep its license text. Do not convert the project. Known links between files: drawer needs modal and spinner; toast needs notification and the `motion` package.
 3. Remove `src/app/globals.css`. Import `@/styles/globals.css`, then `@/styles/afridly.css`.
 4. Load Inter. Set `lang="en"` on `<html>`. No `dark` class: the site is light only.
-5. Keep the `AGENTS.md` that Next.js made here.
+5. Keep the `AGENTS.md` that Next.js made here. BoardUI's `init` adds its own AI rules to it and to `.cursor/`: undo both.
 6. `.env.example` is already here. `.gitignore` hides every `.env*` file, so add the line `!.env.example` below `.env*`. Never open or commit `.env.local`.
 
 ## Steps

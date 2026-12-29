@@ -10,7 +10,9 @@
 
 Also make simple pages for `/products`, `/services`, `/work`, `/about`, `/contact` and `/privacy`, with only a title and one true sentence, so no link is broken. Later steps fill them.
 
-The Products menu reads `src/content/products.js`. Create that file here with the first product from `pages.md`.
+The Products menu reads `src/content/products.js`. Create that file here with the first product from `pages.md`. Until step 10 makes the product pages, its link goes to `/products#school-management`.
+
+The menu rows are real links with BoardUI's row styles, because BoardUI's own rows are buttons and cannot open in a new tab.
 
 ## Steps
 
