@@ -229,3 +229,33 @@ html {
     }
   }
 }
+
+/* Section reveal, set by Reveal.jsx. Printing and reduced motion always show the content. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  [data-reveal] {
+    transition:
+      opacity 500ms var(--ease-brand),
+      transform 500ms var(--ease-brand);
+  }
+
+  [data-reveal="waiting"] {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: none;
+  }
+  [data-reveal] .step-line {
+    transition: stroke-dashoffset 1200ms var(--ease-brand) 150ms;
+  }
+
+  [data-reveal="waiting"] .step-line {
+    stroke-dashoffset: 1;
+    transition: none;
+  }
+}
+
+/* Line through the four steps in "How we work" */
+.step-line {
+  stroke: var(--afridly-ink);
+  stroke-width: 2;
+  stroke-dasharray: 1;
+}

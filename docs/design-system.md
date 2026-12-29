@@ -133,7 +133,7 @@ Inter through `next/font/google`, variable `--font-inter`. Use BoardUI type util
 |---|---|---|
 | Hero headline | `text-display-4-semibold` (32 px) | `text-large-title-semibold` (64 px) |
 | Page title | `text-display-4-semibold` (32 px) | `text-display-2-semibold` (48 px) |
-| Section title | `text-title-1-semibold` (24 px) | `text-display-4-semibold` (32 px) |
+| Section title on home | `text-display-4-semibold` (32 px) | `text-display-2-semibold` (48 px) |
 | Card title | `text-title-3-semibold` (18 px) | same |
 | Reading text | `text-headline-regular` (16 px) | same |
 | Small labels, buttons, form hints | `text-body-*` (14 px) | same |

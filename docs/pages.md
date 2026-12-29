@@ -13,14 +13,14 @@ The copy is a first draft. The owner approves the text before launch. OPEN items
 | Order | Section | Content |
 |---|---|---|
 | 1 | Hero | Centered: outline tag, headline, one sentence, two buttons, then the glass panel below |
-| 2 | Product | The first product, its status, link |
-| 3 | Services | Two or three cards. Each has a small UI picture made in code on top, title and text below |
-| 4 | How we work | Four numbered steps joined by a drawn line |
+| 2 | Product | Left: title, problem, status, link. Right: three registers with the same student marked in lime, joined by lines to one student record. "Concept preview with sample data" |
+| 3 | Services | Two pictures of different width, made in code: a company website and a small team tool. Name and text below each, no card box |
+| 4 | How we work | Four large numbers on a line that draws once: across on desktop, down on phones and tablets |
 | 5 | Selected work | Two or three approved projects |
 | 6 | Founder note | Two or three honest sentences, link to About |
 | 7 | Contact band | One large rounded ink panel with the logo mark, one sentence and the lime button |
 
-Every section starts the same way: small outline label, large title, one sentence, all centered. No testimonials, client counts, statistics or prices, because there are none yet.
+Every section starts with a small outline label and a large title, but each has its own layout, so the page does not look like repeated cards. No testimonials, client counts, statistics or prices, because there are none yet.
 
 Hero draft:
 

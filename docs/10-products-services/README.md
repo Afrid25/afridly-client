@@ -2,7 +2,9 @@
 
 **Goal.** Products and services come from one place and show their true status.
 **Read first:** [pages](../pages.md), [motion](../motion.md) 4 to 6.
-**Needs:** 09, O7.
+**Needs:** 09. O7 is answered: business websites, and custom web applications.
+
+The product page gets the newsletter form in C07. Until then it has a "Contact us" button.
 
 ## Build
 
@@ -15,6 +17,8 @@
 **C10.2** Commit: `add services page`
 
 **C10.3** Commit: `show product, services and how we work on home`
+
+**C10.4** Commit: `add contact band to home`
 
 ## How to test
 
