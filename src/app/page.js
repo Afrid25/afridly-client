@@ -1,3 +1,4 @@
+import { ContactBand } from "@/components/sections/ContactBand";
 import { Hero } from "@/components/sections/Hero";
 import { HowWeWork } from "@/components/sections/HowWeWork";
 import { ProductPreview } from "@/components/sections/ProductPreview";
@@ -10,6 +11,7 @@ export default function Home() {
       <ProductPreview />
       <ServicesPreview />
       <HowWeWork />
+      <ContactBand />
     </>
   );
 }
