@@ -75,8 +75,9 @@ export function MobileMenu({ pathname, className }) {
             {products.map(({ slug, name, status }) => (
               <Link
                 key={slug}
-                href={`/products#${slug}`}
+                href={`/products/${slug}`}
                 onClick={close}
+                aria-current={pathname === `/products/${slug}` ? "page" : undefined}
                 className={cx(rowClass, "ps-6")}
               >
                 {name}

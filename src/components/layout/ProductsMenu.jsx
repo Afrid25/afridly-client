@@ -40,7 +40,13 @@ export function ProductsMenu({ pathname, className, currentClassName }) {
       </DropdownTrigger>
       <DropdownPopover aria-label="Products" offset={16} className="w-[300px]">
         {products.map(({ slug, name, status }) => (
-          <Link key={slug} href={`/products#${slug}`} onClick={close} className={rowClass}>
+          <Link
+            key={slug}
+            href={`/products/${slug}`}
+            onClick={close}
+            aria-current={pathname === `/products/${slug}` ? "page" : undefined}
+            className={rowClass}
+          >
             {name}
             <StatusTag status={status} />
           </Link>
