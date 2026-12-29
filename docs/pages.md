@@ -57,7 +57,7 @@ Detail page: name and status, problem, who it is for, "Planned" and "Available n
 
 ## Services `/services`
 
-Each service: what it is, who it is for, what you get, contact button. Placeholder until O7 is answered: **Business websites** and **Custom web applications**. No prices and no fixed delivery promises.
+Each service: what it is, who it is for, what you get, contact button. For now (decision D19): **Business websites** and **Custom web applications**. No prices and no fixed delivery promises.
 
 ## Work `/work`
 
