@@ -153,25 +153,34 @@ html {
   }
 }
 
-/* Large logo mark, centered behind the panel: its peaks show above the panel and, from tablet up,
- * its feet show below. It stays under the buttons, inside the space above the panel. */
+/* Large logo mark, centered behind the panel. The frame starts at the panel's top edge and cuts
+ * the mark there, so nothing shows above the panel and the strokes seem to run on behind the glass.
+ * Only the feet show, below the panel. */
+.hero-mark-frame {
+  position: absolute;
+  inset: 0 0 -160px;
+  overflow: clip;
+  pointer-events: none;
+}
+
 .hero-mark {
   position: absolute;
   inset-inline: 0;
-  top: -72px;
+  bottom: 104px;
   width: 260px;
   margin-inline: auto;
 }
 
 @media (width >= 48rem) {
   .hero-mark {
+    top: -40px;
+    bottom: auto;
     width: 704px;
   }
 }
 
 @media (width >= 64rem) {
   .hero-mark {
-    top: -76px;
     width: 780px;
   }
 }

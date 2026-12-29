@@ -28,7 +28,7 @@ Hero draft:
 - Headline: "Practical software," / "built around how" / "you work." First line in regular weight, the rest semibold.
 - Text: "We build web products from Chattogram, Bangladesh, starting with tools for schools."
 - Main button: "Contact us". Second: "See what we're building".
-- Panel: a small school dashboard made in code (class list, attendance, one chart) with the visible label **"Concept preview"**. Sample data only, no real student names. Hidden from screen readers, because the text above it carries the meaning. The large logo mark stands behind it. Its top edge shows on the first screen at 1280 x 800.
+- Panel: a small school dashboard made in code (class list, attendance, one chart) with the visible label **"Concept preview"**. Sample data only, no real student names. Hidden from screen readers, because the text above it carries the meaning. The large logo mark stands behind it. The full "92%" shows on the first screen at 1280 x 800.
 
 How we work: 1 Understand the problem. 2 Agree on a small first version. 3 Build and show progress. 4 Launch and improve.
 

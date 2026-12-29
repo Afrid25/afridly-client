@@ -21,7 +21,7 @@ export function Hero() {
             <span className="sm:block">built around how</span>{" "}
             <span className="sm:block">you work.</span>
           </h1>
-          <p className="mt-5 max-w-[58ch] text-headline-regular text-balance text-text-secondary">
+          <p className="mt-6 max-w-[58ch] text-headline-regular text-balance text-text-secondary">
             We build web products from Chattogram, Bangladesh, starting with tools for schools.
           </p>
           <div className="mt-7 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
@@ -33,7 +33,7 @@ export function Hero() {
             </ButtonLink>
           </div>
         </div>
-        <div className="relative mx-auto mt-24 max-w-[1040px] lg:mt-26">
+        <div className="relative mx-auto mt-7 max-w-[1040px]">
           <HeroMark />
           <HeroPanel />
         </div>
