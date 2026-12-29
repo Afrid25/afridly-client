@@ -1,4 +1,5 @@
 import { Inter } from "next/font/google";
+import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { SkipLink } from "@/components/layout/SkipLink";
 import { site } from "@/content/site";
@@ -22,12 +23,13 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={inter.variable}>
-      <body className="font-sans">
+      <body className="flex min-h-dvh flex-col font-sans">
         <SkipLink />
         <Header />
-        <main id="content" tabIndex={-1} className="outline-none">
+        <main id="content" tabIndex={-1} className="flex-1 outline-none">
           {children}
         </main>
+        <Footer />
       </body>
     </html>
   );
