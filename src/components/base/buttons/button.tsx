@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type {
   AnchorHTMLAttributes,
   ButtonHTMLAttributes,
@@ -82,7 +83,8 @@ export interface ButtonProps
 }
 
 export interface ButtonLinkProps
-  extends Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "children"> {
+  extends Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "children" | "href"> {
+  href: string;
   variant?: ButtonVariant;
   size?: ButtonSize;
   iconOnly?: boolean;
@@ -103,7 +105,7 @@ const styles = sortCx({
 
   // Base shape per size (used when label is present OR medium icon-only).
   size: {
-    medium: "h-9 rounded-2lg p-2 text-body-medium",
+    medium: "h-11 md:h-9 pointer-coarse:h-11 rounded-2lg p-2 text-body-medium",
     small:  "h-8 rounded-lg px-2 py-1.5 text-body-medium",
     xs:     "h-6 rounded-sm px-2 text-caption-1-semibold",
   },
@@ -118,7 +120,7 @@ const styles = sortCx({
   //   Every size also gets shrink-0: `overflow-hidden` drops the flex item's
   //   automatic min-width, so a crowded row would otherwise squash the square.
   iconOnlySize: {
-    medium: "size-9 p-0 shrink-0",   // hard 36×36, content-centered
+    medium: "size-11 md:size-9 pointer-coarse:size-11 p-0 shrink-0",   // 44×44 for touch, 36×36 with a mouse
     small:  "size-8 p-0 shrink-0",   // hard 32×32, content-centered
     xs:     "size-6 p-0 shrink-0",   // hard 24×24, content-centered
   },
@@ -137,7 +139,7 @@ const styles = sortCx({
 
   variant: {
     primary: [
-      "bg-button-primary text-text-white shadow-xs",
+      "bg-button-primary text-text-primary shadow-xs",
       "disabled:text-button-primary-disabled-foreground disabled:shadow-none",
       "aria-disabled:text-button-primary-disabled-foreground aria-disabled:shadow-none",
     ].join(" "),
@@ -199,7 +201,7 @@ export function Button<P extends ButtonProps>({
   );
 }
 
-/** Anchor counterpart to Button for navigational actions. */
+/** Link counterpart to Button. Uses next/link, so moving between pages does not reload the site. */
 export function ButtonLink<P extends ButtonLinkProps>({
   variant = "primary",
   size = "medium",
@@ -212,7 +214,7 @@ export function ButtonLink<P extends ButtonLinkProps>({
   ...props
 }: P & WithAccessibleName<P>) {
   return (
-    <a
+    <Link
       ref={ref}
       className={cx(
         styles.base,
@@ -230,7 +232,7 @@ export function ButtonLink<P extends ButtonLinkProps>({
       {!iconOnly && Trailing ? (
         <Trailing className={cx(styles.icon[size], directionalIconClass(Trailing))} aria-hidden />
       ) : null}
-    </a>
+    </Link>
   );
 }
 

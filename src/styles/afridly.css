@@ -39,8 +39,36 @@
 }
 
 /* Focused field: ink border with a lime ring outside it */
-[role="group"][data-focus-within]:has(> :is(input, textarea), > * input) {
+[role="presentation"][data-focus-within]:has(input, textarea) {
   box-shadow:
     inset 0 0 0 2px var(--afridly-ink),
     0 0 0 4px var(--afridly-lime);
+}
+
+/* Text link: a thin line is always there, a thicker one grows over it */
+.text-link-underline {
+  position: relative;
+  border-bottom: 1px solid currentColor;
+}
+
+.text-link-underline::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: -2px;
+  height: 2px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 200ms var(--ease-brand);
+}
+
+:is(a:hover, a:focus-visible) > .text-link-underline::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .text-link-underline::after {
+    transition: none;
+  }
 }
