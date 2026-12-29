@@ -12,5 +12,12 @@ export const mainLinks = [
   { href: "/about", label: "About" },
 ];
 
-/** Real profiles only: { label: "GitHub", href: "https://..." }. Empty = the footer leaves this part out. */
-export const socialLinks = [];
+/** The founder's personal profiles. The footer has one icon per label, see Footer.jsx. */
+export const socialLinks = [
+  { label: "Facebook", href: "https://www.facebook.com/a.f.opu1" },
+  { label: "X", href: "https://x.com/AfridOpu" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/md-afrid-foisal-opu-0474b8307/" },
+  { label: "YouTube", href: "https://www.youtube.com/@LifeCodeWithAfrid" },
+  { label: "Instagram", href: "https://www.instagram.com/a.f.opu1/" },
+  { label: "GitHub", href: "https://github.com/Afrid25" },
+];
