@@ -25,7 +25,7 @@ export default function UiPreview() {
   if (process.env.NODE_ENV === "production") notFound();
 
   return (
-    <main className="mx-auto grid max-w-[1200px] gap-6 px-5 py-28 md:px-8">
+    <div className="mx-auto grid max-w-[1200px] gap-6 px-5 py-28 md:px-8">
       <h1 className="text-display-4-semibold">UI preview</h1>
       <Group title="Buttons">
         {VARIANTS.map((variant) => (
@@ -61,6 +61,6 @@ export default function UiPreview() {
       <Group title="Toasts">
         <ToastDemo />
       </Group>
-    </main>
+    </div>
   );
 }

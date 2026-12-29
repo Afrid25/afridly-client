@@ -1,13 +1,13 @@
 import { Inter } from "next/font/google";
+import { site } from "@/content/site";
 import "@/styles/globals.css";
 import "@/styles/afridly.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata = {
-  title: "Afridly",
-  description:
-    "Afridly is an early-stage software company in Chattogram, Bangladesh.",
+  title: { default: site.name, template: `%s | ${site.name}` },
+  description: site.description,
   icons: {
     icon: [
       { url: "/brand/favicon.ico", sizes: "32x32" },
@@ -20,7 +20,11 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={inter.variable}>
-      <body className="font-sans">{children}</body>
+      <body className="font-sans">
+        <main id="content" tabIndex={-1} className="outline-none">
+          {children}
+        </main>
+      </body>
     </html>
   );
 }
