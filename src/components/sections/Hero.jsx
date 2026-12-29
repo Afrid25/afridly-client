@@ -16,7 +16,7 @@ export function Hero() {
           </p>
           <h1
             id={headingId}
-            className="mt-5 text-display-4-semibold leading-[1.08] tracking-[-0.035em] text-balance text-text-primary md:text-display-2-semibold md:leading-[1.08] lg:text-large-title-semibold lg:leading-[1.06]"
+            className="hero-headline mt-5 text-display-4-semibold leading-[1.08] tracking-[-0.035em] text-balance text-text-primary md:text-display-2-semibold md:leading-[1.08] lg:text-large-title-semibold lg:leading-[1.06]"
           >
             <span className="font-normal sm:block">Practical software,</span>{" "}
             <span className="sm:block">built around how</span>{" "}

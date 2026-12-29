@@ -183,3 +183,48 @@ html {
     width: 560px;
   }
 }
+
+/* Hero motion. The headline is visible from the first paint and only moves up 12 px.
+ * On phones its lines wrap freely, so there it moves as one. */
+@keyframes hero-rise {
+  from {
+    transform: translateY(12px);
+  }
+}
+
+@keyframes hero-drift {
+  to {
+    transform: translateY(56px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @media (width < 40rem) {
+    .hero-headline {
+      animation: hero-rise 600ms var(--ease-brand) backwards;
+    }
+  }
+
+  @media (width >= 40rem) {
+    .hero-headline > span {
+      animation: hero-rise 600ms var(--ease-brand) backwards;
+    }
+
+    .hero-headline > span:nth-child(2) {
+      animation-delay: 80ms;
+    }
+
+    .hero-headline > span:nth-child(3) {
+      animation-delay: 160ms;
+    }
+  }
+
+  /* The mark moves a little slower than the page. It stays still without scroll timelines. */
+  @supports (animation-timeline: scroll()) {
+    .hero-mark {
+      animation: hero-drift linear both;
+      animation-timeline: scroll();
+      animation-range: 0 800px;
+    }
+  }
+}
