@@ -7,6 +7,7 @@ import { usePathname } from "next/navigation";
 import { ButtonLink } from "@/components/base/buttons/button";
 import { mainLinks } from "@/content/site";
 import { cx } from "@/utils/cx";
+import { MobileMenu } from "./MobileMenu";
 import { ProductsMenu } from "./ProductsMenu";
 
 const SCROLL_START = 24;
@@ -71,6 +72,7 @@ export function Header() {
         <ButtonLink href="/contact" className="max-md:hidden">
           Contact us
         </ButtonLink>
+        <MobileMenu pathname={pathname} className="md:hidden" />
       </div>
     </header>
   );
