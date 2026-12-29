@@ -27,7 +27,10 @@ import { motion, useMotionTemplate, useMotionValue, useReducedMotion, useSpring 
 const SPRING = { stiffness: 200, damping: 15, mass: 0.3 };
 const canHover = () => window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
-/** Leans toward the mouse. `max` counts edge to edge, so 10 is 5 degrees each way. */
+/**
+ * Leans toward the mouse. `max` counts edge to edge, so 10 is 5 degrees each way. The outer box stays
+ * flat and follows the mouse. If the leaning box did, its edge would move away and the card would shake.
+ */
 export function TiltCard({ children, max = 10, className }) {
   const isReduced = useReducedMotion();
   const x = useMotionValue(0);
@@ -49,8 +52,10 @@ export function TiltCard({ children, max = 10, className }) {
   };
 
   return (
-    <motion.div onMouseMove={lean} onMouseLeave={rest} style={{ transform }} className={className}>
-      {children}
-    </motion.div>
+    <div onMouseMove={lean} onMouseLeave={rest}>
+      <motion.div style={{ transform }} className={className}>
+        {children}
+      </motion.div>
+    </div>
   );
 }
