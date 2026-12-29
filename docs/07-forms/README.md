@@ -14,13 +14,19 @@
 | `src/app/contact/page.js` | Contact page |
 | `src/app/newsletter/confirm/`, `unsubscribe/` | A button that sends the token |
 
-Motion 8 to 12.
+`border-beam` runs around the newsletter field only while it is focused (`active`), on an ink surface. It has no `"use client"`, so import it inside our own client component.
+
+Motion 8 to 12. If the footer already exists, add `NewsletterForm` to it.
 
 ## Steps
 
-**07.1** Commit: `Add contact form with clear errors and safe retries`
+**C07.1** Commit: `forward form requests to the server`
 
-**07.2** Commit: `Add newsletter signup, confirm and unsubscribe`
+**C07.2** Commit: `add contact form with clear errors and safe retries`
+
+**C07.3** Commit: `add newsletter signup`
+
+**C07.4** Commit: `add confirm and unsubscribe pages`
 
 ## How to test
 

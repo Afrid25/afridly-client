@@ -10,7 +10,11 @@
 
 ## Steps
 
-**11.1** Commit: `Add work and about pages`
+**C11.1** Commit: `add work page with project type labels`
+
+**C11.2** Commit: `add about page`
+
+**C11.3** Commit: `show selected work and founder note on home`
 
 ## How to test
 

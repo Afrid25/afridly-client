@@ -10,7 +10,11 @@
 
 ## Steps
 
-**12.1** Commit: `Add privacy page, error pages and SEO details`
+**C12.1** Commit: `add privacy page`
+
+**C12.2** Commit: `add not found and error pages`
+
+**C12.3** Commit: `add page titles, sitemap and share image`
 
 ## How to test
 

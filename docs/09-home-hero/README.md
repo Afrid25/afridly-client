@@ -1,16 +1,20 @@
 # Client 09: home hero
 
 **Goal.** A visitor understands in seconds what Afridly builds.
-**Read first:** [pages: home](../pages.md#home-), [design system](../design-system.md) (Glass, Gradient), [motion](../motion.md) 1 to 3.
+**Read first:** [pages: home](../pages.md#home-), [design system](../design-system.md) (Glass, Hero backdrop), [motion](../motion.md) 1 to 3.
 **Needs:** 08.
 
 ## Build
 
-`src/components/sections/Hero.jsx` and the dashboard panel made in code, with the visible label "Concept preview".
+`src/components/sections/Hero.jsx`: centered text, and below it the dashboard panel made in code, with the visible label "Concept preview". The panel follows the Glass CRM idea: sidebar, greeting, attendance as one large number, thin progress bars, a short class list.
 
 ## Steps
 
-**09.1** Commit: `Build the home hero`
+**C09.1** Text, buttons, light sweep. Commit: `add home hero with headline and main actions`
+
+**C09.2** Commit: `add concept preview panel to the hero`
+
+**C09.3** Commit: `add calm entrance motion to the hero`
 
 ## How to test
 

@@ -4,7 +4,7 @@ The copy is a first draft. The owner approves the text before launch. OPEN items
 
 ## Shared
 
-**Header.** Wordmark, Products (menu), Services, Work, About, and a "Contact us" button. Transparent at the top, glass after 24 px of scroll. On mobile: wordmark and menu button that opens a drawer. First focusable item is "Skip to content". The Products menu lists each product with its status, then "All products".
+**Header.** Logo (`public/brand/logo-on-light.svg`, links to home), Products (menu), Services, Work, About, and a "Contact us" button. It floats: `fixed`, 12 px from the top, inside the container width, with rounded corners (`rounded-2xl` on mobile, `rounded-3xl` from `md`), 64 px high, glass background and a thin border. At the top it is as wide as the container and quiet. After 24 px of scroll it narrows to 960 px, gets a more solid background and a soft shadow, in 300 ms. Its height never changes, and the page below does not move, because the header is `fixed`. On mobile the width stays the same. On mobile: logo and menu button that opens a drawer. First focusable item is "Skip to content". The Products menu lists each product with its status, then "All products".
 
 **Footer.** One line about Afridly, page links, newsletter form, privacy link, real social links only, year.
 
@@ -12,20 +12,23 @@ The copy is a first draft. The owner approves the text before launch. OPEN items
 
 | Order | Section | Content |
 |---|---|---|
-| 1 | Hero | Headline, one sentence, two buttons, glass panel |
+| 1 | Hero | Centered: outline tag, headline, one sentence, two buttons, then the glass panel below |
 | 2 | Product | The first product, its status, link |
-| 3 | Services | Two or three cards |
-| 4 | How we work | Four steps joined by a drawn line |
+| 3 | Services | Two or three cards. Each has a small UI picture made in code on top, title and text below |
+| 4 | How we work | Four numbered steps joined by a drawn line |
 | 5 | Selected work | Two or three approved projects |
 | 6 | Founder note | Two or three honest sentences, link to About |
-| 7 | Contact band | One sentence and the main button |
+| 7 | Contact band | One large rounded ink panel with the logo mark, one sentence and the lime button |
+
+Every section starts the same way: small outline label, large title, one sentence, all centered. No testimonials, client counts, statistics or prices, because there are none yet.
 
 Hero draft:
 
-- Headline: "Practical software," / "built around how" / "you work."
+- Tag: "Early-stage software company".
+- Headline: "Practical software," / "built around how" / "you work." First line in regular weight, the rest semibold.
 - Text: "Afridly is an early-stage software company in Chattogram, Bangladesh. We build web products, starting with tools for schools."
 - Main button: "Contact us". Second: "See what we're building".
-- Panel: a small school dashboard made in code (class list, attendance, one chart) with the visible label **"Concept preview"**. Sample data only, no real student names. Hidden from screen readers, because the text beside it carries the meaning.
+- Panel: a small school dashboard made in code (class list, attendance, one chart) with the visible label **"Concept preview"**. Sample data only, no real student names. Hidden from screen readers, because the text above it carries the meaning. The large logo mark stands behind it. Its top edge shows on the first screen at 1280 x 800.
 
 How we work: 1 Understand the problem. 2 Agree on a small first version. 3 Build and show progress. 4 Launch and improve.
 

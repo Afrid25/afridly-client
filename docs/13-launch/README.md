@@ -9,10 +9,13 @@
 1. Deploy the server first, then the client. Each one deploys from its own GitHub repository.
 2. Set production env values. `INTERNAL_API_KEY` must be the same on both.
 3. Run the index script once on the production database.
+4. Delete `src/app/ui-preview`.
 
 ## Steps
 
-**13.1** Commit: `Prepare the site for launch`
+**C13.1** Commit: `remove the preview page before launch`
+
+**C13.2** Fix what the launch check shows. One commit per fix, named after the fix.
 
 ## How to test
 

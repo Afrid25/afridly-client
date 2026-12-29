@@ -6,13 +6,15 @@
 
 ## Build
 
-`src/content/products.js` and `services.js`, `StatusTag`, `ProductCard`, `/products`, `/products/[slug]`, `/services`, and the remaining home sections.
+`src/content/products.js` and `services.js`, `StatusTag`, `ProductCard` (with the beUI tilt), `SectionHeading`, `Reveal`, `/products`, `/products/[slug]`, `/services`, and the remaining home sections.
 
 ## Steps
 
-**10.1** Commit: `Add products and services`
+**C10.1** Commit: `add product list and details with status`
 
-**10.2** Commit: `Finish the home page sections`
+**C10.2** Commit: `add services page`
+
+**C10.3** Commit: `show product, services and how we work on home`
 
 ## How to test
 

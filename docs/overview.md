@@ -32,7 +32,7 @@ Also: `sitemap.xml`, `robots.txt`, one share image, favicon.
 
 ## Not in version 1
 
-Login, roles, admin panel, member area, join-us applications, payment, AI features, blog, videos page, second language, light mode, analytics.
+Login, roles, admin panel, member area, join-us applications, payment, AI features, blog, videos page, second language, dark mode, analytics.
 
 ## Stack
 
@@ -45,7 +45,7 @@ Login, roles, admin panel, member area, join-us applications, payment, AI featur
 | Animation | CSS first; `motion` only through BoardUI Toast |
 | Validation | `zod` |
 
-Checked on 2026-12-29 in a throwaway project: Next.js 16.5.3, React 19.3.1, Tailwind 4.3.3. BoardUI components copied from its public repository built under `src/` in a JavaScript project, with the navy theme applied. The BoardUI install command itself was not run there.
+Checked on 2026-12-29 in a throwaway project: Next.js 16.5.3, React 19.3.1, Tailwind 4.3.3. BoardUI components copied from its public repository built under `src/` in a JavaScript project, with the earlier navy theme applied. The ink and lime theme has not been built yet. The BoardUI install command itself was not run there.
 
 ## Folder structure
 
