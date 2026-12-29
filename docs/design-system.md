@@ -8,9 +8,9 @@ Ideas taken from the references (never their code, images or text):
 
 | Reference | What we take |
 |---|---|
-| Racdox | Main layout reference: wide header that becomes a floating bar on scroll, centered headline, small label above each section title, service cards with a small UI picture on top, one large rounded panel for the call to action |
-| Glancer | Light and bold weight mixed in one headline, small outline tags, much empty space |
-| Glass CRM | The hero panel: glass sidebar, greeting, one large number card, thin progress bars, rounded cards with small gaps |
+| [Racdox](https://racdox.com) | Main layout reference: wide header that becomes a floating bar on scroll, centered headline, small label above each section title, service cards with a small UI picture on top, one large rounded panel for the call to action |
+| [Glancer](https://motionsites.ai/design/react-vision) | Light and bold weight mixed in one headline, small outline tags, much empty space |
+| [Glass CRM](https://smartduke.studio/templates/glass-crm) | The hero panel: glass sidebar, greeting, one large number card, thin progress bars, rounded cards with small gaps |
 | BoardUI | All real components |
 | beUI | `tilt-card` source file (MIT), changed to our tokens. Its scroll reveal is only an idea, see `motion.md` |
 | Libraries.dev | `border-beam` (MIT) around the newsletter field while it is focused, on an ink surface only. Added in C07 |
@@ -95,14 +95,19 @@ Mark 1B, "Fold and cut" (decision D17). Files are in `public/brand/`. The word i
 | Browser tab | `favicon.svg`, `favicon.ico` |
 | Phone and social profile | `apple-touch-icon.png`, `app-icon.svg`, `icon-512.png` |
 
-- On a light background the mark always sits in its ink tile, so the lime stays visible.
+- On a light background the mark always sits in its ink tile, so the lime stays visible. One exception: the large decorative mark in the hero, see "Hero backdrop".
 - Below 32 px use the favicon version. It has no cut, because the cut turns into a speck.
-- Do not recolor, tilt, stretch or outline it. Keep free space of at least a quarter of its height around it.
+- Do not recolor, tilt, stretch or outline it (the hero mark swaps white for ink, nothing else does). Keep free space of at least a quarter of its height around it.
 - Header size: 40 px high.
 
 ## Hero backdrop
 
-The large logo mark stands behind the hero glass panel, in ink and lime. It is decoration, so hide it from screen readers. No color glow and no decorative gradients anywhere. Buttons stay one solid color.
+The large logo mark stands behind the hero glass panel, in ink and lime. It is decoration, so hide it from screen readers. This is the only place where the mark stands on the light page without its ink tile:
+
+- Shapes from `mark-on-dark.svg`. White becomes ink, its grey facet becomes `#39423E`, the lime and its dark facet `#96C41E` stay. The pale highlight `#F0FFB0` is left out, because it fades into the page.
+- It never touches the text or the buttons, and never makes the panel harder to read. Check this at 320, 768, 1024, 1280 and 1440 px after any change to its size or place.
+
+No color glow and no decorative gradients anywhere. Buttons stay one solid color.
 
 ## Glass
 

@@ -1,6 +1,8 @@
 import { ButtonLink } from "@/components/base/buttons/button";
 import { Container } from "@/components/layout/Container";
 import { site } from "@/content/site";
+import { HeroMark } from "./HeroMark";
+import { HeroPanel } from "./HeroPanel";
 
 const headingId = "hero-heading";
 
@@ -20,7 +22,7 @@ export function Hero() {
             <span className="sm:block">built around how</span>{" "}
             <span className="sm:block">you work.</span>
           </h1>
-          <p className="mt-5 max-w-[58ch] text-headline-regular text-pretty text-text-secondary">
+          <p className="mt-5 max-w-[58ch] text-headline-regular text-balance text-text-secondary">
             {site.description} We build web products, starting with tools for schools.
           </p>
           <div className="mt-7 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
@@ -31,6 +33,10 @@ export function Hero() {
               See what we&apos;re building
             </ButtonLink>
           </div>
+        </div>
+        <div className="relative mx-auto mt-20 max-w-[1040px] lg:mt-18">
+          <HeroMark />
+          <HeroPanel />
         </div>
       </Container>
     </section>

@@ -136,3 +136,50 @@ html {
     transform: translateX(220%);
   }
 }
+
+/* Hero panel: solid on phones, where the header and the open menu are already blurred */
+.hero-panel {
+  background: var(--color-background-primary-default);
+  border: 1px solid var(--afridly-glass-border);
+  box-shadow: 0 24px 64px rgb(11 15 14 / 0.12);
+}
+
+@media (width >= 48rem) {
+  @supports (backdrop-filter: blur(14px)) {
+    .hero-panel {
+      background: var(--afridly-glass);
+      backdrop-filter: blur(14px);
+    }
+  }
+}
+
+/* Large logo mark: it rises above the panel on the right, and stays clear of the text and buttons */
+.hero-mark {
+  position: absolute;
+  top: -52px;
+  right: -8px;
+  width: 200px;
+}
+
+@media (width >= 48rem) {
+  .hero-mark {
+    top: -88px;
+    right: -24px;
+    width: 280px;
+  }
+}
+
+@media (width >= 64rem) {
+  .hero-mark {
+    top: -124px;
+    right: -48px;
+    width: 480px;
+  }
+}
+
+@media (width >= 80rem) {
+  .hero-mark {
+    right: -56px;
+    width: 560px;
+  }
+}
