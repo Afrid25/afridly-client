@@ -24,10 +24,10 @@ const classes = [
 ];
 
 const week = [
-  { day: "Sun", percent: 90 },
-  { day: "Mon", percent: 84 },
+  { day: "Sun", percent: 88 },
+  { day: "Mon", percent: 76 },
   { day: "Tue", percent: 94 },
-  { day: "Wed", percent: 88 },
+  { day: "Wed", percent: 83 },
   { day: "Thu", percent: 92 },
 ];
 
@@ -44,11 +44,11 @@ const statusDot = {
   Absent: "border-2 border-(--afridly-ink)",
 };
 
-const cardClass = "rounded-2xl bg-background-secondary-default p-4 md:bg-(--afridly-glass)";
+const cardClass = "rounded-2xl bg-background-secondary-default p-4 md:bg-white/60";
 
 function Sidebar() {
   return (
-    <div className="hidden w-[200px] shrink-0 rounded-2xl bg-(--afridly-glass) p-3 lg:block">
+    <div className="hidden w-[200px] shrink-0 rounded-2xl bg-white/45 p-3 lg:block">
       <p className="px-3 pt-2 pb-4 text-headline-semibold text-text-primary">School</p>
       <ul className="flex flex-col gap-1">
         {menu.map(({ label, Icon, isActive }) => (
@@ -74,11 +74,11 @@ function AttendanceCard() {
   return (
     <div className="flex flex-col rounded-2xl bg-(--afridly-ink) p-5 text-white md:row-span-2">
       <p className="text-body-medium text-white/75">Attendance today</p>
-      <p className="mt-2 text-[72px] leading-none font-semibold tracking-[-0.05em] tabular-nums lg:text-[88px]">
+      <p className="mt-2 text-[80px] leading-none font-semibold tracking-[-0.05em] tabular-nums md:text-[104px]">
         92<span className="text-[0.5em] text-(--afridly-lime)">%</span>
       </p>
       <p className="mt-2 text-body-regular text-white/75">184 of 200 students are here</p>
-      <ul className="mt-auto flex flex-col gap-4 pt-8">
+      <ul className="flex flex-1 flex-col justify-between gap-4 pt-8">
         {classes.map(({ name, present, total }) => (
           <li key={name}>
             <div className="flex justify-between text-body-medium">
@@ -110,7 +110,7 @@ function WeekCard() {
           return (
             <li key={day} className="flex flex-1 flex-col items-center gap-1.5 text-body-medium">
               <span className="text-text-secondary tabular-nums">{percent}%</span>
-              <div className="flex h-20 w-full max-w-9 items-end overflow-hidden rounded-lg bg-(--afridly-ink)/8">
+              <div className="flex h-24 w-full max-w-9 items-end overflow-hidden rounded-lg bg-(--afridly-ink)/8">
                 <div
                   className={cx(
                     "w-full rounded-lg",
@@ -156,10 +156,10 @@ export function HeroPanel() {
     <div aria-hidden className="hero-panel relative flex gap-2 rounded-3xl p-2">
       <Sidebar />
       <div className="min-w-0 flex-1">
-        <div className="flex flex-col-reverse items-start gap-3 px-3 pt-3 pb-4 sm:flex-row sm:justify-between">
+        <div className="mb-2 flex flex-col-reverse items-start gap-3 rounded-2xl bg-white/45 p-3 sm:flex-row sm:justify-between">
           <div>
             <p className="text-title-1-semibold tracking-[-0.02em] text-text-primary">Good morning</p>
-            <p className="text-body-regular text-text-secondary">Four classes have marked attendance.</p>
+            <p className="text-body-regular text-text-primary">Four classes have marked attendance.</p>
           </div>
           <p className="rounded-full border border-(--afridly-ink)/40 px-3 py-1 text-body-medium text-text-primary">
             Concept preview

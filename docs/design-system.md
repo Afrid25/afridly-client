@@ -105,6 +105,7 @@ Mark 1B, "Fold and cut" (decision D17). Files are in `public/brand/`. The word i
 The large logo mark stands behind the hero glass panel, in ink and lime. It is decoration, so hide it from screen readers. This is the only place where the mark stands on the light page without its ink tile:
 
 - Shapes from `mark-on-dark.svg`. White becomes ink, its grey facet becomes `#39423E`, the lime and its dark facet `#96C41E` stay. The pale highlight `#F0FFB0` is left out, because it fades into the page.
+- It is centered behind the panel. Its peaks show above the panel and, from 768 px, its feet show below, so it reads as the logo.
 - It never touches the text or the buttons, and never makes the panel harder to read. Check this at 320, 768, 1024, 1280 and 1440 px after any change to its size or place.
 
 No color glow and no decorative gradients anywhere. Buttons stay one solid color.
