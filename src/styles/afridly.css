@@ -1,0 +1,46 @@
+/* Afridly theme: ink and lime. Overrides BoardUI tokens, so it is imported
+ * after globals.css. Light only. Rules: docs/design-system.md */
+
+:root {
+  --afridly-ink: #0B0F0E;
+  --afridly-lime: #D4FF3D;
+  --afridly-line: #D5DCD0;
+  --afridly-glass: rgb(255 255 255 / 0.72);
+  --afridly-glass-border: rgb(255 255 255 / 0.90);
+  --ease-brand: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --color-background-full: #E9EDE6;
+  --color-background-primary-default: #FFFFFF;
+  --color-background-secondary-default: #F4F6F2;
+  --color-text-primary: #0B0F0E;
+  --color-text-secondary: #4A544C;
+  --color-text-tertiary: #5D675F;
+
+  /* BoardUI's accent (checkbox, focus ring, link button) becomes ink, not lime */
+  --color-accent-50: #F4F6F2;
+  --color-accent-100: #E9EDE6;
+  --color-accent-200: #D5DCD0;
+  --color-accent-300: #A9B3A6;
+  --color-accent-400: #39423E;
+  --color-accent-500: #0B0F0E;
+  --color-accent-600: #0B0F0E;
+  --color-accent-700: #0B0F0E;
+  --color-accent-800: #0B0F0E;
+  --color-accent-900: #0B0F0E;
+  --color-accent-950: #0B0F0E;
+
+  /* The info toast uses blue directly, not the accent */
+  --color-notification-information-background: var(--color-accent-100);
+  --color-notification-information-foreground: var(--color-accent-600);
+
+  --gradient-button-primary-default: linear-gradient(#D4FF3D, #D4FF3D);
+  --gradient-button-primary-hover: linear-gradient(#C4F02B, #C4F02B);
+  --gradient-button-primary-active: linear-gradient(#B3DE1F, #B3DE1F);
+}
+
+/* Focused field: ink border with a lime ring outside it */
+[role="group"][data-focus-within]:has(> :is(input, textarea), > * input) {
+  box-shadow:
+    inset 0 0 0 2px var(--afridly-ink),
+    0 0 0 4px var(--afridly-lime);
+}
