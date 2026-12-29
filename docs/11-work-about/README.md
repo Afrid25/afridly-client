@@ -1,0 +1,25 @@
+# Client 11: work and about
+
+**Goal.** Honest proof of what we can do.
+**Read first:** [pages: work, about](../pages.md).
+**Needs:** 10, O3, O4.
+
+## Build
+
+`src/content/work.js`, `/work`, `/about`.
+
+## Steps
+
+**11.1** Commit: `Add work and about pages`
+
+## How to test
+
+- Every project shows its kind.
+- Every link was opened and works.
+
+Also: lint and build pass; it works at 320, 768 and 1280 px, by keyboard, and with reduced motion.
+
+## Do not
+
+- Do not let coursework look like client work.
+- Do not show children's photos or names from Salah40 without permission.
